@@ -2,7 +2,7 @@
 
                                               SIERRA NEVADA WATERSHED ANALYSIS SYSTEM
                                             USGS STREAMFLOW DATA PROCESSING REPORT  V3.0
-                                                  RUN 2026-12-28 23:49:10 UTC
+                                                  RUN 2026-12-29 21:12:13 UTC
 
 ====================================================================================================================================
 
@@ -11,37 +11,37 @@ SECTION I: LATEST DAILY MEAN VS NORMAL FOR THE DATE
 
   SITE ID  STATION                    DATE             CFS      P10      P25   MEDIAN      P75      P90    % MED  CLASS
 ------------------------------------------------------------------------------------------------------------------------------------
-  11274790 Tuolumne R Grand Canyon    2026-12-27     69.10    16.30    45.15    81.30   188.50   300.80    85.0%  NORMAL
-  11276500 Tuolumne R nr Hetch Hetchy 2026-12-27     48.20    37.66    45.25    52.30    56.30   117.90    92.2%  NORMAL
-  11284400 Big Creek nr Groveland     2026-12-27      6.20     0.03     0.34     0.90     6.23    34.27   688.9%  NORMAL
-  11289650 Tuolumne R bl La Grange    2026-12-27    506.00   162.10   174.00   245.00   347.25  1738.60   206.5%  ABOVE NORMAL
-  11290000 Tuolumne R at Modesto      2026-12-27    511.00   204.50   261.50   364.50   458.00  1845.00   140.2%  ABOVE NORMAL
-  11264500 Merced R at Happy Isles    2026-12-25     46.20    15.01    32.45    56.55    89.83   188.80    81.7%  NORMAL
-  11266500 Merced R at Pohono Bridge  2026-12-27     83.30    26.31    61.38   108.00   198.75   439.40    77.1%  NORMAL
-  11303000 Stanislaus R at Ripon      2026-12-27    241.00   208.00   249.25   338.00   643.50  1169.00    71.3%  BELOW NORMAL
+  11274790 Tuolumne R Grand Canyon    2026-12-28     70.60    16.30    44.65    81.30   189.50   300.80    86.8%  NORMAL
+  11276500 Tuolumne R nr Hetch Hetchy 2026-12-28     53.10    37.66    45.65    52.25    56.38   124.80   101.6%  NORMAL
+  11284400 Big Creek nr Groveland     2026-12-28      1.26     0.03     0.35     0.95     7.11    46.07   132.6%  NORMAL
+  11289650 Tuolumne R bl La Grange    2026-12-28    506.00   162.00   174.00   245.00   347.25  1782.40   206.5%  ABOVE NORMAL
+  11290000 Tuolumne R at Modesto      2026-12-28    550.00   203.10   270.00   365.50   458.00  2048.00   150.5%  ABOVE NORMAL
+  11264500 Merced R at Happy Isles    2026-12-28     50.70    14.00    30.20    54.50   102.00   192.60    93.0%  NORMAL
+  11266500 Merced R at Pohono Bridge  2026-12-28     83.00    25.68    60.65   108.00   204.50   443.90    76.9%  NORMAL
+  11303000 Stanislaus R at Ripon      2026-12-28    273.00   207.10   244.25   350.00   698.25  1368.00    78.0%  NORMAL
 
 SECTION II: LAST 30 DAYS VS NORMAL FOR THOSE DATES
   % NORMAL = 30-DAY TOTAL FLOW / TOTAL OF THE DAILY MEDIANS. TREND = LAST 7 DAYS VS THE 7 BEFORE, +/-10% OR MORE.
 
   SITE ID   STATION                    DAYS    MEAN CFS    MIN CFS    MAX CFS  % NORMAL DAYS<P10 DAYS>P90  7-DAY TREND
 ------------------------------------------------------------------------------------------------------------------------------------
-  11274790  Tuolumne R Grand Canyon      30       74.82      50.20     168.00    117.2%        0        0  RISING      17.6%
-  11276500  Tuolumne R nr Hetch Hetchy   30       46.80      43.20      53.10     90.0%        0        0  STEADY
-  11284400  Big Creek nr Groveland       30        0.39       0.00       6.20     96.3%        0        0  RISING    1983.3%
-  11289650  Tuolumne R bl La Grange      30      211.73     179.00     506.00     86.5%        0        0  RISING      57.4%
-  11290000  Tuolumne R at Modesto        30      215.27     186.00     511.00     63.8%       13        0  RISING      29.6%
-  11264500  Merced R at Happy Isles      30       53.75      38.30      87.90    125.8%        0        0  STEADY
-  11266500  Merced R at Pohono Bridge    30       93.55      62.10     203.00    109.1%        0        0  RISING      13.8%
-  11303000  Stanislaus R at Ripon        30      207.37     194.00     245.00     66.0%       18        0  STEADY
+  11274790  Tuolumne R Grand Canyon      30       74.56      50.20     168.00    114.7%        0        0  RISING      19.3%
+  11276500  Tuolumne R nr Hetch Hetchy   30       46.82      43.20      53.10     90.4%        0        0  STEADY
+  11284400  Big Creek nr Groveland       30        0.44       0.00       6.20     99.0%        0        0  RISING    1637.5%
+  11289650  Tuolumne R bl La Grange      30      222.63     179.00     506.00     90.9%        0        0  RISING      82.0%
+  11290000  Tuolumne R at Modesto        30      227.30     186.00     550.00     67.0%       13        0  RISING      55.7%
+  11264500  Merced R at Happy Isles      30       53.76      38.30      87.90    123.8%        0        0  STEADY
+  11266500  Merced R at Pohono Bridge    30       93.00      62.10     203.00    106.4%        0        0  RISING      12.8%
+  11303000  Stanislaus R at Ripon        30      209.60     194.00     273.00     66.3%       18        0  STEADY
 
 SECTION III: WATERSHED BASINS
   GAGES ON ONE RIVER MEASURE THE SAME WATER, SO THEY ARE NOT ADDED. THE LOWEST GAGE IS WHAT LEAVES THE BASIN.
 
   BASIN       GAGES   LOWEST GAGE (BASIN OUTFLOW)       CFS  CLASS             MUCH BELOW  BELOW NORMAL  ABOVE MUCH ABOVE
 ------------------------------------------------------------------------------------------------------------------------------------
-  TUOLUMNE      5     Tuolumne R at Modesto          511.00  ABOVE NORMAL               0      0      3      2          0
-  MERCED        2     Merced R at Pohono Bridge       83.30  NORMAL                     0      0      2      0          0
-  STANISLAUS    1     Stanislaus R at Ripon          241.00  BELOW NORMAL               0      1      0      0          0
+  TUOLUMNE      5     Tuolumne R at Modesto          550.00  ABOVE NORMAL               0      0      3      2          0
+  MERCED        2     Merced R at Pohono Bridge       83.00  NORMAL                     0      0      2      0          0
+  STANISLAUS    1     Stanislaus R at Ripon          273.00  NORMAL                     0      0      1      0          0
 
 SECTION IV: RUN SUMMARY
 
