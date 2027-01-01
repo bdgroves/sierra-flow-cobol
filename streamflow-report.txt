@@ -2,7 +2,7 @@
 
                                               SIERRA NEVADA WATERSHED ANALYSIS SYSTEM
                                             USGS STREAMFLOW DATA PROCESSING REPORT  V3.0
-                                                  RUN 2026-12-31 20:55:49 UTC
+                                                  RUN 2027-01-01 21:19:55 UTC
 
 ====================================================================================================================================
 
@@ -11,43 +11,43 @@ SECTION I: LATEST DAILY MEAN VS NORMAL FOR THE DATE
 
   SITE ID  STATION                    DATE             CFS      P10      P25   MEDIAN      P75      P90    % MED  CLASS
 ------------------------------------------------------------------------------------------------------------------------------------
-  11274790 Tuolumne R Grand Canyon    2026-12-30    430.00    16.00    43.70    79.50   183.50   322.40   540.9%  MUCH ABOVE NORMAL
-  11276500 Tuolumne R nr Hetch Hetchy 2026-12-30     76.10    38.20    44.48    52.00    57.00   124.60   146.3%  ABOVE NORMAL
-  11284400 Big Creek nr Groveland     2026-12-30    265.00     0.03     0.35     1.01     8.84    67.40 26237.6%  MUCH ABOVE NORMAL
-  11289650 Tuolumne R bl La Grange    2026-12-30    866.00   163.00   174.00   245.00   347.00  3102.80   353.5%  ABOVE NORMAL
-  11290000 Tuolumne R at Modesto      2026-12-30   1260.00   203.10   266.25   367.50   465.25  3385.00   342.9%  ABOVE NORMAL
+  11274790 Tuolumne R Grand Canyon    2026-12-31    293.00    16.00    43.35    73.70   177.00   307.60   397.6%  ABOVE NORMAL
+  11276500 Tuolumne R nr Hetch Hetchy 2026-12-31     84.00    38.20    44.15    52.00    57.35   125.50   161.5%  ABOVE NORMAL
+  11284400 Big Creek nr Groveland     2026-12-31    211.00     0.03     0.35     1.12     9.94    93.79 18839.3%  MUCH ABOVE NORMAL
+  11289650 Tuolumne R bl La Grange    2026-12-31   1030.00   163.00   174.00   256.00   348.25  3308.00   402.3%  ABOVE NORMAL
+  11290000 Tuolumne R at Modesto      2026-12-31   3610.00   203.10   250.00   368.50   475.00  3482.00   979.6%  MUCH ABOVE NORMAL
   11264500 Merced R at Happy Isles    2026-12-30    102.00    13.18    29.65    53.95   113.25   227.90   189.1%  NORMAL
-  11266500 Merced R at Pohono Bridge  2026-12-30    188.00    24.95    60.25   107.50   213.75   521.50   174.9%  NORMAL
-  11303000 Stanislaus R at Ripon      2026-12-30    473.00   205.10   238.25   361.00   803.75  1908.00   131.0%  NORMAL
+  11266500 Merced R at Pohono Bridge  2026-12-31    314.00    24.95    59.85   107.50   231.00   539.80   292.1%  ABOVE NORMAL
+  11303000 Stanislaus R at Ripon      2026-12-31   1140.00   205.00   235.75   365.00   808.50  1956.00   312.3%  ABOVE NORMAL
 
 SECTION II: LAST 30 DAYS VS NORMAL FOR THOSE DATES
   % NORMAL = 30-DAY TOTAL FLOW / TOTAL OF THE DAILY MEDIANS. TREND = LAST 7 DAYS VS THE 7 BEFORE, +/-10% OR MORE.
 
   SITE ID   STATION                    DAYS    MEAN CFS    MIN CFS    MAX CFS  % NORMAL DAYS<P10 DAYS>P90  7-DAY TREND
 ------------------------------------------------------------------------------------------------------------------------------------
-  11274790  Tuolumne R Grand Canyon      30       85.99      50.20     430.00    130.2%        0        1  RISING     119.3%
-  11276500  Tuolumne R nr Hetch Hetchy   30       47.72      43.20      76.10     92.6%        0        0  RISING      19.2%
-  11284400  Big Creek nr Groveland       30        9.38       0.05     265.00   1864.0%        0        1  RISING   33016.7%
-  11289650  Tuolumne R bl La Grange      30      266.47     182.00     866.00    108.9%        0        0  RISING     184.2%
-  11290000  Tuolumne R at Modesto        30      279.50     186.00    1260.00     81.5%       13        0  RISING     174.4%
+  11274790  Tuolumne R Grand Canyon      30       90.16      50.20     430.00    134.9%        0        1  RISING     175.8%
+  11276500  Tuolumne R nr Hetch Hetchy   30       48.93      43.20      84.00     95.0%        0        0  RISING      30.3%
+  11284400  Big Creek nr Groveland       30       16.40       0.05     265.00   3048.1%        0        2  RISING   53646.2%
+  11289650  Tuolumne R bl La Grange      30      294.40     182.00    1030.00    120.2%        0        0  RISING     250.5%
+  11290000  Tuolumne R at Modesto        30      391.00     186.00    3610.00    113.6%       13        1  RISING     433.7%
   11264500  Merced R at Happy Isles      30       55.49      38.30     102.00    125.8%        0        0  RISING      28.9%
-  11266500  Merced R at Pohono Bridge    30       91.50      62.10     190.00    101.1%        0        0  RISING      41.9%
-  11303000  Stanislaus R at Ripon        30      220.03     194.00     473.00     68.7%       18        0  RISING      33.6%
+  11266500  Merced R at Pohono Bridge    30       95.63      62.10     314.00    103.8%        0        0  RISING      86.0%
+  11303000  Stanislaus R at Ripon        30      250.77     194.00    1140.00     77.7%       18        0  RISING     103.1%
 
 SECTION III: WATERSHED BASINS
   GAGES ON ONE RIVER MEASURE THE SAME WATER, SO THEY ARE NOT ADDED. THE LOWEST GAGE IS WHAT LEAVES THE BASIN.
 
   BASIN       GAGES   LOWEST GAGE (BASIN OUTFLOW)       CFS  CLASS             MUCH BELOW  BELOW NORMAL  ABOVE MUCH ABOVE
 ------------------------------------------------------------------------------------------------------------------------------------
-  TUOLUMNE      5     Tuolumne R at Modesto         1260.00  ABOVE NORMAL               0      0      0      3          2
-  MERCED        2     Merced R at Pohono Bridge      188.00  NORMAL                     0      0      2      0          0
-  STANISLAUS    1     Stanislaus R at Ripon          473.00  NORMAL                     0      0      1      0          0
+  TUOLUMNE      5     Tuolumne R at Modesto         3610.00  MUCH ABOVE NORMAL          0      0      0      3          2
+  MERCED        2     Merced R at Pohono Bridge      314.00  ABOVE NORMAL               0      0      1      1          0
+  STANISLAUS    1     Stanislaus R at Ripon         1140.00  ABOVE NORMAL               0      0      0      1          0
 
 SECTION IV: RUN SUMMARY
 
     GAGES PROCESSED ..................     8
     DAILY NORMALS READ ...............  2928
-    DAILY MEANS READ .................   474
+    DAILY MEANS READ .................   473
     RECORDS SKIPPED (INVALID) ........     0
     GAGES STALE OR WITHOUT DATA ......     0
     WATERSHED BASINS .................     3
